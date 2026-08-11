@@ -49,7 +49,3 @@ Para publicar solamente la página:
 ```bash
 firebase deploy --only hosting
 ```
-
-## Trabajo en equipo
-
-Cada integrante debe usar su propia cuenta de GitHub, crear una rama, hacer commits de su módulo y enviar un Pull Request al repositorio principal.

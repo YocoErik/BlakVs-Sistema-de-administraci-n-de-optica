@@ -1,0 +1,20 @@
+/* Carga las clases de Tailwind utilizadas en toda la interfaz. */
+@import "tailwindcss";
+
+/* Botón principal que puede reutilizarse en otras pantallas. */
+.PrimaryButton {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-radius: 12px;
+  background: #d4af37;
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #0b0b0b;
+}
+
+/* Cambio visual cuando el cursor se encuentra sobre el botón. */
+.PrimaryButton:hover {
+  opacity: 0.9;
+}
